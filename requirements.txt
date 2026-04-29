@@ -1,0 +1,14 @@
+﻿nltk
+Sastrawi
+tqdm
+wordcloud
+matplotlib
+transformers
+tf-keras
+torch
+numpy
+pandas
+seaborn
+tensorflow
+scikit-learn
+google-play-scraper
