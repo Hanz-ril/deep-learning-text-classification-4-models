@@ -1,10 +1,10 @@
-# 📊 LinkedIn Text Classification using Deep Learning
+# LinkedIn Text Classification using Deep Learning
 
 This project focuses on sentiment analysis of text data scraped from LinkedIn using multiple deep learning approaches. The main objective is to achieve high classification performance (target accuracy: **85%–92%**) by comparing four different modeling schemes.
 
 ---
 
-## 🚀 Project Overview
+## Project Overview
 
 In this project, text data is processed through a complete Natural Language Processing (NLP) pipeline, followed by implementation and evaluation of multiple deep learning models.
 
@@ -12,13 +12,13 @@ The project highlights how different approaches—from traditional machine learn
 
 ---
 
-## 🧠 Problem Statement
+## Problem Statement
 
 How can we effectively classify sentiment from user-generated text data using deep learning models while achieving high accuracy?
 
 ---
 
-## 📁 Dataset
+## Dataset
 
 - Source: Scraped from LinkedIn
 - Type: Text data with rating-based labels
@@ -29,7 +29,7 @@ How can we effectively classify sentiment from user-generated text data using de
 
 ---
 
-## ⚙️ Data Preprocessing
+## Data Preprocessing
 
 The following preprocessing steps are applied:
 
@@ -41,26 +41,26 @@ The following preprocessing steps are applied:
 
 ---
 
-## 🧪 Model Schemes
+## Model Schemes
 
 This project compares **4 different modeling approaches**:
 
-### 1. 🥇 BiLSTM + Word Embedding
+### 1. BiLSTM + Word Embedding
 
 - Sequential deep learning model
 - Captures contextual dependencies in text
 
-### 2. 🥈 TF-IDF + Deep Neural Network (DNN)
+### 2. TF-IDF + Deep Neural Network (DNN)
 
 - Feature extraction using TF-IDF
 - Classification using fully connected layers
 
-### 3. 🥉 TF-IDF + Data Split Variation
+### 3. TF-IDF + Data Split Variation
 
 - Uses alternative data splitting strategy (70/15/15)
 - Focus on model robustness and generalization
 
-### 4. 🚀 IndoBERT Fine-Tuning
+### 4. IndoBERT Fine-Tuning
 
 - Transformer-based model
 - Pretrained language model for Indonesian NLP
@@ -68,7 +68,7 @@ This project compares **4 different modeling approaches**:
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Python
 - TensorFlow / Keras
@@ -81,7 +81,7 @@ This project compares **4 different modeling approaches**:
 
 ---
 
-## 📊 Evaluation Metrics
+## Evaluation Metrics
 
 - Accuracy
 - Precision
@@ -91,7 +91,7 @@ This project compares **4 different modeling approaches**:
 
 ---
 
-## 📈 Results
+## Results
 
 All models were evaluated and compared based on performance metrics.
 
@@ -100,7 +100,7 @@ All models were evaluated and compared based on performance metrics.
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 1. Clone repository:
 
@@ -117,18 +117,18 @@ pip install -r requirements.txt
 3. Run training:
 
 ```bash
-python train.py
+python model_training.py
 ```
 
 or open:
 
 ```bash
-notebook.ipynb
+model_training.ipynb
 ```
 
 ---
 
-## 📌 Key Insights
+## Key Insights
 
 - Traditional methods like TF-IDF are still effective for baseline models
 - Deep learning models (BiLSTM) improve contextual understanding
@@ -137,19 +137,19 @@ notebook.ipynb
 
 ---
 
-## 🎯 Conclusion
+## Conclusion
 
 This project demonstrates the effectiveness of combining multiple NLP approaches to solve text classification problems. The comparison between models provides valuable insights into choosing the right architecture for real-world applications.
 
 ---
 
-## 📎 Notes
+# Notes
 
 - Dataset is not fully shared due to scraping limitations
 - Model performance may vary depending on dataset size and quality
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 Developed as part of a Deep Learning assignment and portfolio project.
